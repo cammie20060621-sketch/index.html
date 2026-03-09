@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Table Exercise</title>
+
+<style>
+table {
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+th, td {
+  padding: 5px;
+  text-align: left;
+}
+</style>
+
+</head>
+
+<body>
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Student ID</th>
+  </tr>
+  <tr>
+    <td>Min-Yun Hsueh</td>
+    <td>113403528</td>
+  </tr>
+</table>
+
+</body>
+</html>
